@@ -60,6 +60,8 @@ formify-website/
 - Poppins (Primary)
 - Montserrat (Secondary)
 
-## License
+## Conclusion
 
-MIT
+This project demonstrates modern frontend development skills through responsive HTML forms,
+interactive UI/UX design, smooth animations, and professional user input handling using HTML,
+CSS, and JavaScript.
